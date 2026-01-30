@@ -1,0 +1,115 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  text-align:center;
+}
+
+header{
+  padding:10px 40px;
+  display:flex;
+  align-items:center;
+}
+
+.logo{
+  width:40px;
+  height:20px;
+  border:2px solid ;
+}
+
+nav a{
+
+  margin:0 15px;
+  text-decoration:none;
+  color:red;
+  font-size:14px;
+}
+
+.he1{
+    background-image: url(../cover.jpg);
+  position:relative;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+h1{
+  font-size:70px;
+  letter-spacing:10px;
+}
+
+h3{
+  color:cyan;
+  margin:20px 0;
+  font-size:22px;
+}
+.he3{
+  display:flex;
+  margin-top:20px;
+  flex-direction: column;
+}
+
+input{
+  padding:10px 15px;
+  border-radius:20px;
+  border:none;
+  width:250px;
+  outline:none;
+  display: block;
+  outline: none;
+}
+
+button{
+  margin-left:10px;
+  padding:10px 30px;
+  border:none;
+  border-radius:20px;
+  background:cyan;
+  color:black;
+  font-weight:bold;
+  display: inline-block;
+}
+.k{
+  height:250px;
+  background: blue;
+  position:relative;
+}
+.kk{
+  display:flex;
+  justify-content:space-around;
+  padding:15px;
+  background:brown;
+  font-size:10px;
+  text-align:center;
+}
+.box{
+    background-color: white;
+}
+.heba{
+  display:flex;
+  padding:20px;
+  gap:15px;
+  justify-content: space-between;
+}
+
+.cool h2{
+  font-size:18px;
+}
+
+.image img{
+  width:120px;
+  height:150px;
+  border-radius:5px;
+}
+
+footer{
+background: red;
+  color:white;
+  text-align:center;
+  padding:10px;
+  font-size:12px;
+}
